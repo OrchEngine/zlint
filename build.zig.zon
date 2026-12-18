@@ -40,7 +40,6 @@
         "build.zig.zon",
         "src",
         "tasks",
-        "custom_rules",
         "vendor/chameleon",
         "vendor/smart_pointers",
         "vendor/recover",
