@@ -52,6 +52,10 @@ rules and the `zdepends` report binary. Upstream: `DonIsaac/zlint`, MIT.
 
 ### M2 — Custom structural rules
 
+The OrchEngine rules listed here are no longer bundled with the fork. They live
+in `OrchEngine/orchengine-tools` under `zig/zlint_rules` and are compiled in with
+`-Dcustom_rules`.
+
 - [x] `max-function-lines` (default off; project config enables)
 - [x] `max-complexity`
 - [x] `max-params`
